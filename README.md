@@ -1,3 +1,17 @@
 # random projects
-yeah
-i guess
+
+A collection of random coding projects made out of boredom while at my 42 campus
+
+## Usage and installation
+
+* Clone the repo
+* Compile *.c using your C compiler of choice
+* Profit
+
+## List of shit made so far:
+
+* `char *reverse_string(char *str)`: Returns a reversed **str**.
+* `int	check_palindrome(char *string)`: Returns 0 if **str** is a palindrome, 1 if it isn't.
+* `void shit_balls(int count, int div1, int div2)`: Fizzbuzz but with extra shit and balls. **count** indicates how many numbers to print, **div1** is dividing number for "shit", **div2** is dividing number for "balls'.
+* long	`thousands(long num)`: Returns how many thousands **num** has (why even bother what's the point lol).
+

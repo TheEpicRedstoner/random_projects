@@ -1,20 +1,20 @@
 #include "header.h"
 
-int	check_palindrome(char *string)
+int	check_palindrome(char *str)
 {
 	int indexf;
 	int indexb;
 
 	indexf = 0;
-	indexb = strlen(string) - 1;
-	while(indexf < indexb && string[indexf] != '\0')
+	indexb = strlen(str) - 1;
+	while(indexf < indexb && str[indexf] != '\0')
 	{
-		if (string[indexf] != string[indexb])
+		if (str[indexf] != str[indexb])
 		{
-			return (1);
+			return (0);
 		}
 		indexb -= 1;
 		indexf += 1;
 	}
-	return (0);
+	return (1);
 }

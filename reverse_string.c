@@ -1,6 +1,6 @@
 #include "header.h"
 
-char *reverse_string(char *str)
+char	*reverse_string(char *str)
 {
 	int index;
 	int length;
@@ -23,12 +23,5 @@ char *reverse_string(char *str)
 		index += 1;
 	}
 	out[index] = '\0';
-	index -= 1;
-	while (index >= 0)
-	{
-		str[index] = out[index];
-		index -= 1;
-	}
-	free(out);
-	return (str);
+	return (out);
 }

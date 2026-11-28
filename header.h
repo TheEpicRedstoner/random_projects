@@ -4,9 +4,10 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <unistd.h>
 
-char *reverse_string(char *str);
-int	check_palindrome(char *string);
-void shit_balls(int count, int div1, int div2);
-
+char	*reverse_string(char *str);
+int		check_palindrome(char *str);
+void	shit_balls(int count, int div1, int div2);
+long	thousands(long num);
 #endif
