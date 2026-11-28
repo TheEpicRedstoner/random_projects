@@ -9,5 +9,6 @@ int	main(void)
 	printf("Before: %s\n", string);
 	printf("After: %s\n", reverse_string(string));
 	printf("%lo\n", thousands(113434134));
+	square_maker(7, 7, 0);
 	return (0);
 }
