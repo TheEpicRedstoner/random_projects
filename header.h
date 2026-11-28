@@ -7,5 +7,6 @@
 
 char *reverse_string(char *str);
 int	check_palindrome(char *string);
+void shit_balls(unsigned int count, unsigned int div1, unsigned int div2);
 
 #endif
