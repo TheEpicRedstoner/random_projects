@@ -4,7 +4,7 @@ int	main(void)
 {
 	char *string;
 	string = "i'm not taking my sneakers off, i am sneakers o'toole.";
-	shit_balls(20, 4, 7);
+	shit_balls(67, 6, 7);
 	printf("%i\n", check_palindrome(string));
 	printf("Before: %s\n", string);
 	printf("After: %s\n", reverse_string(string));
