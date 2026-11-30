@@ -10,5 +10,6 @@ int	main(void)
 	printf("After: %s\n", reverse_string(string));
 	printf("%lo\n", thousands(113434134));
 	square_maker(7, 7, 0);
+	square_maker_deluxe(50, 25, ' ', '-', '|', '+');
 	return (0);
 }
