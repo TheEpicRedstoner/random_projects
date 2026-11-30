@@ -5,6 +5,7 @@ int	main(void)
 	char *string;
 	char b_sort[] = "bfuhmvojwdnpaqtxhgizeskyrcl";
 	char i_sort[] = "bfuhmvojwdnpaqtxhgizeskyrcl";
+	char s_sort[] = "bfuhmvojwdnpaqtxhgizeskyrcl";
 
 	string = "i'm not taking my sneakers off, i am sneakers o'toole.";
 	shit_balls(67, 6, 7);
@@ -17,5 +18,7 @@ int	main(void)
 	sort_bubble(b_sort);
 	printf("\n");
 	sort_insertion(i_sort);
+	printf("\n");
+	sort_selection(s_sort);
 	return (0);
 }

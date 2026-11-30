@@ -16,6 +16,5 @@ void	square_maker_deluxe(int width, int height, char fill, char topbottom, char 
 void	swap(int index, int jndex, char *list);
 int		sort_bubble(char *list);
 int		sort_insertion(char *list);
-
-
+int		sort_selection(char *list);
 #endif
