@@ -3,7 +3,9 @@
 int	main(void)
 {
 	char *string;
-	char sort[] = "bfuhmvojwdnpaqtxhgizeskyrcl";
+	char b_sort[] = "bfuhmvojwdnpaqtxhgizeskyrcl";
+	char i_sort[] = "bfuhmvojwdnpaqtxhgizeskyrcl";
+
 	string = "i'm not taking my sneakers off, i am sneakers o'toole.";
 	shit_balls(67, 6, 7);
 	printf("%i\n", check_palindrome(string));
@@ -12,6 +14,8 @@ int	main(void)
 	printf("%lo\n", thousands(113434134));
 	square_maker(7, 7, 0);
 	square_maker_deluxe(14, 7, ' ', '-', '|', '+');
-	bubble_sort(sort);
+	sort_bubble(b_sort);
+	printf("\n");
+	sort_insertion(i_sort);
 	return (0);
 }

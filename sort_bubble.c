@@ -1,17 +1,6 @@
 #include "header.h"
 
-static void	swap(int index, int jndex, char *list)
-{
-	char	temp;
-
-	temp = list[index];
-	list[index] = list[jndex];
-	list[jndex] = temp;
-	index += 1;
-	jndex += 1;
-}
-
-int	bubble_sort(char *list)
+int	sort_bubble(char *list)
 {
 	int	done;
 	int	index;
@@ -33,6 +22,8 @@ int	bubble_sort(char *list)
 			if (list[index] > list[jndex])
 			{
 				swap(index, jndex, list);
+				index += 1;
+				jndex += 1;
 				done = 0;
 			}
 			else if (list[index] <= list[jndex])
