@@ -5,8 +5,8 @@ A collection of random coding projects made out of boredom while at my 42 campus
 ## Usage and installation
 
 * Clone the repo
-* Compile *.c using your C compiler of choice
-* Profit
+* Compile *.c using your C compiler of choice or run whichever Python program you want
+* Profit (please don't actually profit)
 
 ## List of shit made so far:
 
@@ -17,6 +17,7 @@ A collection of random coding projects made out of boredom while at my 42 campus
 * `long	thousands(long num)`: Returns how many thousands **num** has (why even bother what's the point lol).
 * `void	square_maker(unsigned int width, unsigned int height, int filled)`: Draws a square of '#' characters to the terminal output with customizable **width**, **height** and a **filled** toggle. **width** is multiplied by 2 to compensate ascii character sizes.
 * `void	square_maker_deluxe(int width, int height, char fill, char topbottom, char edges, char corner)`: Draws a square of characters with manual character selection for the top/bottom borders, the edge borders, the corners and the inside.
+* `int	bubble_sort(char *list)`: Bubble sort algorithm. Compares whether index 1 is bigger than index 2, swaps if true, go to next index, repeat when at end until list is sorted.
 
 ### Python
 * `def square_maker(width, height, filled)`: Draws a square of '#' characters to the terminal output with customizable **width**, **height** and a **filled** toggle. **width** is multiplied by 2 to compensate ascii character sizes.
