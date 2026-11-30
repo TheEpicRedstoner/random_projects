@@ -1,6 +1,6 @@
 #include "header.h"
 
-int		sort_insertion(char *list)
+int	sort_insertion(char *list)
 {
 	int	main;
 	int	index;
