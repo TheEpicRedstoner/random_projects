@@ -3,7 +3,7 @@
 int	main(void)
 {
 	char *string;
-	char bg_sort[] = "qwertyuiopasdfghjklzxcvbnm";
+	char bg_sort[] = "qwerty";
 	char b_sort[] = "qwertyuiopasdfghjklzxcvbnm";
 	char i_sort[] = "qwertyuiopasdfghjklzxcvbnm";
 	char s_sort[] = "qwertyuiopasdfghjklzxcvbnm";
