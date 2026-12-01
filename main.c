@@ -4,6 +4,8 @@ int	main(void)
 {
 	char *string;
 	char bg_sort[] = "qwerty";
+	char bgo_sort[] = "qwerty";
+
 	char b_sort[] = "qwertyuiopasdfghjklzxcvbnm";
 	char i_sort[] = "qwertyuiopasdfghjklzxcvbnm";
 	char s_sort[] = "qwertyuiopasdfghjklzxcvbnm";
@@ -18,14 +20,18 @@ int	main(void)
 	printf("%lo\n", thousands(113434134));
 	square_maker(7, 7, 0);
 	square_maker_deluxe(14, 7, ' ', '-', '|', '+');
+	
+	printf("Bogosort: ");
 	sort_bogo(bg_sort);
-	printf("\n");
+	printf("Optimized bogosort: ");
+	sort_bogo(bgo_sort);
+	printf("\nBubble sort: ");
 	sort_bubble(b_sort);
-	printf("\n");
+	printf("\nInsertion sort: ");
 	sort_insertion(i_sort);
-	printf("\n");
+	printf("\nSelection sort: ");
 	sort_selection(s_sort);
-	printf("\n");
+	printf("\nStalin sort: ");
 	sort_stalin(st_sort);
 	return (0);
 }

@@ -14,10 +14,11 @@ void	square_maker(unsigned int width, unsigned int height, int filled);
 void	square_maker_deluxe(int width, int height, char fill, char topbottom, char edges, char corner);
 
 void	swap(int index, int jndex, char *list);
+int		sort_bogo(char *list);
+int		sort_bogo_optimized(char *list);
 int		sort_bubble(char *list);
 int		sort_insertion(char *list);
 int		sort_selection(char *list);
-int		sort_bogo(char *list);
 int		sort_stalin(char *list);
 
 #endif
