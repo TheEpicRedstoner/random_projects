@@ -17,4 +17,5 @@ void	swap(int index, int jndex, char *list);
 int		sort_bubble(char *list);
 int		sort_insertion(char *list);
 int		sort_selection(char *list);
+int		sort_bogo(char *list);
 #endif

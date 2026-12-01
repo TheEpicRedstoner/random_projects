@@ -3,9 +3,9 @@
 int	main(void)
 {
 	char *string;
-	char b_sort[] = "bfuhmvojwdnpaqtxhgizeskyrcl";
-	char i_sort[] = "bfuhmvojwdnpaqtxhgizeskyrcl";
-	char s_sort[] = "bfuhmvojwdnpaqtxhgizeskyrcl";
+	char b_sort[] = "qwertyuiopasdfghjklzxcvbnm";
+	char i_sort[] = "qwertyuiopasdfghjklzxcvbnm";
+	char s_sort[] = "qwertyuiopasdfghjklzxcvbnm";
 
 	string = "i'm not taking my sneakers off, i am sneakers o'toole.";
 	shit_balls(67, 6, 7);
