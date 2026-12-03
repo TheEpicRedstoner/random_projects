@@ -4,13 +4,13 @@ int	main(void)
 {
 	char *string;
 	char bg_sort[] = "qwerty";
-	char bgo_sort[] = "qwerty";
+	// char bgo_sort[] = "qwerty";
 
 	char b_sort[] = "qwertyuiopasdfghjklzxcvbnm";
 	char i_sort[] = "qwertyuiopasdfghjklzxcvbnm";
+	char q_sort[] = "qwertyuiopasdfghjklzxcvbnm";
 	char s_sort[] = "qwertyuiopasdfghjklzxcvbnm";
 	char st_sort[] = "qwertyuiopasdfghjklzxcvbnm";
-
 
 	string = "i'm not taking my sneakers off, i am sneakers o'toole.";
 	shit_balls(67, 6, 7);
@@ -29,6 +29,8 @@ int	main(void)
 	sort_bubble(b_sort);
 	printf("\nInsertion sort: ");
 	sort_insertion(i_sort);
+	printf("\nQuick sort: ");
+	sort_quick(q_sort);
 	printf("\nSelection sort: ");
 	sort_selection(s_sort);
 	printf("\nStalin sort: ");
