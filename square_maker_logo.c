@@ -5,7 +5,7 @@ void	square_maker_logo(int size)
 	int wcount;
 	int hcount;
 	int dcount;
-
+	int cycles;
 	if (size == 0)
 		return ;
 	if (size < 0)
@@ -15,6 +15,7 @@ void	square_maker_logo(int size)
 	wcount = 0;
 	hcount = 0;
 	dcount = 0;
+	cycles = 0;
 	while (hcount < size) 
 	{
 		while (wcount < size)
@@ -74,14 +75,17 @@ void	square_maker_logo(int size)
 				printf("  ");
 				wcount += 1;
 			}
-
+			cycles += 1;
 			// go to the next line
 			if (wcount >= size)
 				printf("\n");
+			
 		}
 		wcount = 0;
 		hcount += 1;
 	}
+	printf("Cycles: %i \n", cycles);
+
 }
 // ::::::::::::::::::
 // ::      ::      ::

@@ -28,6 +28,16 @@ int	main(void)
 	square_maker_logo(9);
 	printf ("\n");
 	square_maker_logo(11);
+	printf ("\n");
+	square_maker_logo(13);
+	printf ("\n");
+	square_maker_logo(15);
+	printf ("\n");
+	square_maker_logo(17);
+	printf ("\n");
+	square_maker_logo(19);
+	printf ("\n");
+	square_maker_logo(21);
 
 	printf("\nBogosort: ");
 	sort_bogo(bg_sort);
