@@ -20,8 +20,16 @@ int	main(void)
 	printf("%lo\n", thousands(113434134));
 	square_maker(7, 7, 0);
 	square_maker_deluxe(14, 7, ' ', '-', '|', '+');
-	
-	printf("Bogosort: ");
+	printf ("\n");
+	square_maker_logo(5);
+	printf ("\n");
+	square_maker_logo(7);
+	printf ("\n");
+	square_maker_logo(9);
+	printf ("\n");
+	square_maker_logo(11);
+
+	printf("\nBogosort: ");
 	sort_bogo(bg_sort);
 	// printf("\nOptimized bogosort: ");
 	// sort_bogo_optimized(bgo_sort);
