@@ -23,8 +23,8 @@ int	main(void)
 	
 	printf("Bogosort: ");
 	sort_bogo(bg_sort);
-	printf("Optimized bogosort: ");
-	sort_bogo(bgo_sort);
+	// printf("\nOptimized bogosort: ");
+	// sort_bogo_optimized(bgo_sort);
 	printf("\nBubble sort: ");
 	sort_bubble(b_sort);
 	printf("\nInsertion sort: ");
