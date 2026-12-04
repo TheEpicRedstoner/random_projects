@@ -1,5 +1,5 @@
 #include "header.h"
-
+// <Y> //
 static void	shuffle(char *list)
 {
 	int index;

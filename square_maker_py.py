@@ -1,3 +1,4 @@
+# <Y> #
 def square_maker(width, height, filled):
 	wcount = 0
 	hcount = 0

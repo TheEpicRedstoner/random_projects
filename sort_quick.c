@@ -1,5 +1,5 @@
 #include "header.h"
-
+// <Y> //
 int		sort_quick(char *list)
 {
 	if (strlen(list) <= 1)

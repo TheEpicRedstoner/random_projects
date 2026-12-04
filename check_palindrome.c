@@ -1,5 +1,5 @@
 #include "header.h"
-
+// <Y> //
 int	check_palindrome(char *str)
 {
 	int indexf;

@@ -1,5 +1,5 @@
 #include "header.h"
-
+// <Y> //
 void	shit_balls(int count, int div1, int div2)
 {
 	int num;

@@ -1,5 +1,5 @@
 #include "header.h"
-
+// <Y> //
 void	square_maker_deluxe(int width, int height, char fill, char topbottom, char edges, char corner)
 {
 	int wcount;

@@ -1,5 +1,5 @@
 #include "header.h"
-
+// <Y> //
 int	sort_stalin(char *list)
 {
 	int	index;
