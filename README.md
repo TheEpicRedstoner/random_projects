@@ -30,3 +30,4 @@ A collection of random coding projects made out of boredom while at my 42 campus
 
 ### Python
 * `def square_maker(width, height, filled)`: Draws a square of '#' characters to the terminal output with customizable **width**, **height** and a **filled** toggle. **width** is multiplied by 2 to compensate ascii character sizes.
+`def square_maker_logo(size)`: Draws my logo of **size** ranging from 1 to integer limit to the terminal.
