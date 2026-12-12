@@ -38,6 +38,8 @@ int	main(void)
 	square_maker_logo(19);
 	printf ("\n");
 	square_maker_logo(11);
+	printf("\n");
+	square_maker_logo_deluxe(11);
 
 
 	printf("\nBogosort: ");
@@ -55,6 +57,5 @@ int	main(void)
 	printf("\nStalin sort: ");
 	sort_stalin(st_sort);
 	printf ("\n");
-	square_maker_logo_deluxe(11);
 	return (0);
 }
