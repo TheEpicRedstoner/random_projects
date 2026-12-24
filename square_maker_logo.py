@@ -54,7 +54,7 @@ def square_maker_logo(size):
 
 			# go to next line
 			if (wcount >= size):
-				print("")
+				print("\n")
 		wcount = 0
 		hcount += 1
 

@@ -15,7 +15,7 @@ def square_maker(width, height, filled):
 					print(" ", end ="")
 				wcount += 1
 			if (wcount >= width * 2):
-				print("")
+				print("\n")
 		wcount = 0
 		hcount += 1
 
