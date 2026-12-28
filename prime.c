@@ -1,8 +1,8 @@
 #include "header.h"
 
-int main(void)
+void	prime(int count)
 {
-	unsigned long long i;
+	int i;
 	unsigned long long j;
 	unsigned long long num;
 	int prime;
@@ -11,25 +11,28 @@ int main(void)
 	num = 2;
 	i = 0;
 	j = 1;
-
-	while (i >= 0)
+	if (count < 0)
+		count = -count;
+	while (i < count)
 	{
-		j = num;
+		j = num / 2;
 		if ((num % 2) == 0 && num != 2)
 			num += 1;
 		while (j > 0)
 		{
-			if (j == num)
-				j -= 1;
-			else if (num % j == 0 && j != 1)
+			if (num % j == 0 && j != 1)
+			{
 				prime = 0;
+				break ;
+			}
 			j -= 1;
 		}
 		if (prime == 1)
+		{
 			printf ("%llu \n", num);
+			i += 1;
+		}
 		num += 1;
 		prime = 1;
-		i += 1;
 	}
-	return (0);
 }

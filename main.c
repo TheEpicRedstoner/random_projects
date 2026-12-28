@@ -21,26 +21,14 @@ int	main(void)
 	square_maker(7, 7, 0);
 	square_maker_deluxe(14, 7, ' ', '-', '|', '+');
 	printf ("\n");
-	square_maker_logo(5);
-	printf ("\n");
-	square_maker_logo(7);
-	printf ("\n");
-	square_maker_logo(9);
-	printf ("\n");
-	square_maker_logo(11);
-	printf ("\n");
-	square_maker_logo(13);
-	printf ("\n");
-	square_maker_logo(15);
-	printf ("\n");
-	square_maker_logo(17);
-	printf ("\n");
-	square_maker_logo(19);
-	printf ("\n");
 	square_maker_logo(11);
 	printf("\n");
 	square_maker_logo_deluxe(11);
-
+	printf("\nfibonacci sequence:\n");
+	fibonacci(14);
+	printf("\n");
+	printf("\nprime numbers:\n");
+	prime(14);
 
 	printf("\nBogosort: ");
 	sort_bogo(bg_sort);

@@ -14,6 +14,9 @@ void	square_maker(unsigned int width, unsigned int height, int filled);
 void	square_maker_deluxe(int width, int height, char fill, char topbottom, char edges, char corner);
 void	square_maker_logo(int size);
 void	square_maker_logo_deluxe(int size);
+void	prime(int count);
+void	fibonacci(int count);
+
 
 void	swap(int index, int jndex, char *list);
 int		sort_bogo(char *list);
