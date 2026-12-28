@@ -5,7 +5,9 @@ int	sort_selection(char *list)
 	int	index;
 	int	jndex;
 	int smallest;
+	int	count;
 
+	count = 0;
 	if (strlen(list) <= 1)
 	{
 		printf("%s", list);
@@ -26,11 +28,14 @@ int	sort_selection(char *list)
 			jndex += 1;
 		}
 		if (list[jndex] == '\0')
+		{
 			swap(index, smallest, list);
+			count += 1;
+		}
 		index += 1;
 		jndex = index + 1;
 		smallest = index;
 	}
-	printf("%s", list);
+	printf("%s\nSwap count: %i\n", list, count);
 	return (0);
 }

@@ -4,7 +4,9 @@ int	sort_insertion(char *list)
 {
 	int	main;
 	int	index;
+	int count;
 
+	count = 0;
 	if (strlen(list) <= 1)
 	{
 		printf("%s", list);
@@ -23,8 +25,9 @@ int	sort_insertion(char *list)
 		{
 			swap(index, index - 1, list);
 			index -= 1;
+			count += 1;
 		}
 	}
-	printf("%s", list);
+	printf("%s\nSwap count: %i\n", list, count);
 	return (0);
 }

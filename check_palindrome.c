@@ -10,9 +10,7 @@ int	check_palindrome(char *str)
 	while(indexf < indexb && str[indexf] != '\0')
 	{
 		if (str[indexf] != str[indexb])
-		{
 			return (0);
-		}
 		indexb -= 1;
 		indexf += 1;
 	}

@@ -4,7 +4,9 @@ int	sort_bubble(char *list)
 {
 	int	done;
 	int	index;
+	int	count;
 
+	count = 0;
 	if (strlen(list) <= 1)
 	{
 		printf("%s", list);
@@ -22,11 +24,12 @@ int	sort_bubble(char *list)
 				swap(index, index + 1, list);
 				index += 1;
 				done = 0;
+				count += 1;
 			}
 			else if (list[index] <= list[index + 1])
 				index += 1;
 		}
 	}
-	printf("%s", list);
+	printf("%s\nSwap count: %i\n", list, count);
 	return (0);
 }
